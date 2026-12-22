@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dokya Destek</title>
+<style>
+:root { color-scheme: light dark; --text: #1d1d1f; --muted: #515154; --bg: #ffffff; --link: #0b57d0; --line: #d2d2d7; }
+@media (prefers-color-scheme: dark) { :root { --text: #f5f5f7; --muted: #c7c7cc; --bg: #121214; --link: #8ab4ff; --line: #3a3a3c; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--bg); padding: .5rem; }
+header, main, footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+header { padding-top: 2rem; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+.brand { font-weight: 700; font-size: 1.25rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 1.5rem 0 .5rem; }
+h2 { font-size: 1.35rem; margin: 2rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+h3 { font-size: 1.1rem; margin: 1.25rem 0 .25rem; }
+a { color: var(--link); text-underline-offset: .15em; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.lead, .meta { color: var(--muted); }
+footer { margin-top: 3rem; padding-bottom: 2rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 1rem; }
+</style>
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header>
+<span class="brand">Dokya</span>
+<a href="support.html" lang="en" hreflang="en">English</a>
+</header>
+<main id="icerik">
+<h1>Dokya Destek</h1>
+<p class="lead">Dokya, VoiceOver ile iPhone'da yazı yazmak ve düzenlemek için yapılmış bir metin düzenleyicidir.</p>
+
+<h2>Bize ulaşın</h2>
+<p>Soru, sorun ve önerileriniz için e-posta gönderin: <a href="mailto:fora11ydestek@gmail.com">fora11ydestek@gmail.com</a>. Yazarken iPhone modelinizi, iOS sürümünüzü ve sorunun hangi adımda çıktığını belirtirseniz daha hızlı yardımcı olabiliriz. Genellikle birkaç iş günü içinde yanıt veririz.</p>
+
+<h2>Başlarken</h2>
+<p>Dokya ilk açıldığında kısa bir hareket alıştırması başlar. Alıştırmayı daha sonra bir belgede İşlemler menüsünün en altındaki "Hareket alıştırması" düğmesiyle yeniden açabilirsiniz.</p>
+<p>Belgenin ortasında Gezinme Alanı bulunur. Bu alan doğrudan dokunmayla çalışır; VoiceOver açıkken hareketleri Dokya kendisi algılar, VoiceOver ayarlarında bir şey değiştirmeniz gerekmez.</p>
+
+<h3>Temel hareketler</h3>
+<ul>
+<li>Sağa ya da sola fiske: sonraki ya da önceki birim.</li>
+<li>Yukarı ya da aşağı fiske: birimi büyütür ya da küçültür. Birimler karakter, kelime, satır, cümle ve paragraftır; belgede varsa başlık, tablo, bağlantı, biçim, arama eşleşmesi ve yer imi de eklenir.</li>
+<li>Tek dokunma: bulunduğunuz yeri yeniden okur. Okuma sürerken duraklatır ya da sürdürür.</li>
+<li>Çift dokunma: bulunduğunuz yerde yazmayı açar. Seçim varken İşlemler menüsünü açar.</li>
+<li>Çift dokunup ikinci dokunuşta basılı tutma: seçimi başlatır ya da bitirir.</li>
+<li>Yazarken iki parmakla Z çizmek ya da sağ üstteki "Yazmayı bitir" düğmesi: yazmayı kapatır.</li>
+</ul>
+<p>Aynı komutlar Gezinme Alanı'nın eylemler rotorunda da vardır; Braille ekran ve Anahtarla Denetim kullanıcıları bunları kullanabilir.</p>
+
+<h2>Sık sorulan sorular</h2>
+
+<h3>Belgelerim nerede saklanıyor?</h3>
+<p>Belgeleriniz yalnızca iPhone'unuzda, Dokya'nın kendi alanında saklanır. Bir sunucuya gönderilmez. Uygulamayı silmeden önce gerekli belgeleri Word ya da metin dosyası olarak dışa aktarın.</p>
+
+<h3>Hangi dosyaları açabilirim?</h3>
+<p>Word (.docx), düz metin (.txt), Markdown (.md) ve zengin metin (.rtf) dosyalarını açabilirsiniz. Başlıklar, tablolar, bağlantılar ile kalın, italik ve altı çizili yazılar korunur. Renk, vurgu ve görseller alınmaz; böyle bir durumda Dokya açılışta sizi uyarır, asıl dosyanız değişmez. Eski Word biçimi (.doc) ve parolalı dosyalar açılmaz.</p>
+
+<h3>Belgeyi nasıl dışa aktarırım?</h3>
+<p>Belgedeyken İşlemler menüsünü açın ve "Word olarak dışa aktar" ya da "Metin dosyası olarak dışa aktar" düğmesini seçin. Dosyayı Dosyalar uygulamasına kaydedebilir ya da paylaşabilirsiniz.</p>
+
+<h3>Sildiğim belgeyi geri alabilir miyim?</h3>
+<p>Evet. Silinen belgeler Belgeler ekranındaki Son silinenler bölümüne gider; oradan geri yükleyebilir ya da kalıcı olarak silebilirsiniz.</p>
+
+<h3>Kalın ve italik nasıl yapılır?</h3>
+<p>Bir bölümü seçin ya da bir birimin üzerine gelin, İşlemler menüsünün Biçim bölümünden "Kalın yap", "İtalik yap" ya da "Altını çiz" düğmesini seçin. Donanım klavyesinde Komut B, I ve U da çalışır. Biçimlerin söylenmesi, biçimlerde gezinme ve biçim komutları menüdeki Ayarlar ve yardım bölümünden ayrı ayrı açılıp kapatılabilir.</p>
+
+<h3>Uygulama hangi dilleri destekliyor?</h3>
+<p>Dokya Türkçe ve İngilizce kullanılabilir. iPhone'unuzun dili Türkçe ise Türkçe, değilse İngilizce açılır. Ayarlar &gt; Dokya &gt; Dil bölümünden değiştirebilirsiniz.</p>
+
+<h3>Hangi cihazlarda çalışır?</h3>
+<p>iOS 17 ya da sonrası yüklü iPhone'larda çalışır.</p>
+
+<h2>Gizlilik</h2>
+<p>Dokya hiçbir veri toplamaz. Ayrıntılar için <a href="gizlilik.html">Gizlilik Politikası</a> sayfasına bakın.</p>
+
+</main>
+<footer>
+<p>Dokya · <a href="gizlilik.html">Gizlilik Politikası</a></p>
+</footer>
+</body>
+</html>
